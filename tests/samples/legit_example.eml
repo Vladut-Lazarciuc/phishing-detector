@@ -1,0 +1,18 @@
+Return-Path: <ana@company.example>
+Received: from mail.company.example (198.51.100.7) by mx.colleague.example; Tue, 10 Nov 2026 10:02:11 +0000
+Authentication-Results: mx.colleague.example; spf=pass smtp.mailfrom=company.example; dkim=pass header.d=company.example; dmarc=pass header.from=company.example
+From: Ana Pop <ana@company.example>
+To: colleague@colleague.example
+Subject: Meeting notes from Tuesday
+Date: Tue, 10 Nov 2026 10:01:58 +0000
+Message-ID: <note42@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+
+Here are the notes from our meeting. The agenda for next week is at
+https://www.company.example/agenda
+
+Best,
+Ana
