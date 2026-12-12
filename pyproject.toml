@@ -9,6 +9,9 @@ description = "AI-assisted email phishing detector"
 requires-python = ">=3.10"
 dependencies = ["beautifulsoup4>=4.12"]
 
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
 [project.scripts]
 phishing-detector = "phishing_detector.cli:main"
 
